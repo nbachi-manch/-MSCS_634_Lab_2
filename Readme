@@ -1,0 +1,52 @@
+# KNN vs RNN Classification on Wine Dataset
+
+## Overview
+This lab explores the performance of K-Nearest Neighbors (KNN) and Radius Neighbors (RNN) classifiers using the Wine Dataset from the sklearn library. The dataset contains three classes of wine with different chemical properties as features. The goal is to analyze how parameter choices affect model accuracy and compare both algorithms.
+
+## Purpose
+The purpose of this lab is to understand how KNN and RNN classifiers work, evaluate how parameter tuning impacts performance, and determine which model performs better under different conditions.
+
+## Dataset
+The Wine Dataset is loaded from sklearn.datasets. It includes 13 features and 3 target classes. The dataset is split into 80% training data and 20% testing data.
+
+## Methodology
+
+### K-Nearest Neighbors (KNN)
+The KNN model was implemented using different values of k:
+- k = 1, 5, 11, 15, 21
+
+Each model was trained on the training dataset and evaluated on the test dataset. Accuracy was recorded for each k value.
+
+### Radius Neighbors (RNN)
+The RNN model was implemented using different radius values:
+- radius = 350, 400, 450, 500, 550, 600
+
+Each model was trained and evaluated, and accuracy was recorded for each radius value.
+
+## Results and Observations
+The KNN model showed more stable performance across different values of k. Smaller k values resulted in higher variance, while moderate values provided better generalization.
+
+The RNN model was more sensitive to the choice of radius. Smaller radius values resulted in fewer neighbors and lower accuracy, while larger radius values sometimes included too many points, reducing performance.
+
+## Key Insights
+- KNN performs better when an appropriate k value is selected.
+- RNN performance heavily depends on selecting a suitable radius.
+- KNN is generally more consistent and easier to tune.
+- RNN can be useful when data density varies across regions.
+
+## Challenges
+- Selecting optimal radius values for RNN required experimentation.
+- Distance-based models are sensitive to feature scaling.
+- Balancing bias and variance in KNN was important.
+
+## Conclusion
+KNN provided more reliable and consistent results compared to RNN in this lab. While RNN can be useful in certain scenarios, KNN is generally preferred for its simplicity and stability.
+
+## Files Included
+- Jupyter Notebook (.ipynb)
+- README.md
+
+## How to Run
+1. Open the Jupyter Notebook file.
+2. Run all cells sequentially.
+3. View accuracy results and plots.
